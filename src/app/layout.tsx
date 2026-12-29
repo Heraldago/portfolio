@@ -157,6 +157,18 @@ export default function RootLayout({
             gtag('config', 'G-FD1Y93T0VL');
           `}
         </Script>
+        {/* Otterly.ai tracking */}
+        <Script
+          src="https://t.otterly.ai/seti.js"
+          strategy="afterInteractive"
+        />
+        <Script id="otterly-seti" strategy="afterInteractive">
+          {`
+            window.seti = window.seti || function () { (window.seti.q = window.seti.q || []).push(arguments); };
+            seti('init', 'HT_LGKCQfESKVQKWaIFn');
+            seti('pageview');
+          `}
+        </Script>
       </head>
       <body
         className={`${GeistSans.variable} ${GeistSans.className} bg-background text-foreground min-h-screen flex flex-col font-sans selection:bg-lime selection:text-lime-fg antialiased text-rendering-optimize`}
