@@ -32,6 +32,32 @@ export default function ProjectCard({
             <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
               {project.shortDescription}
             </p>
+
+            <dl className="grid grid-cols-2 gap-4 pt-4 border-t border-border/60 text-xs sm:text-sm">
+              <div>
+                <dt className="text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                  Role
+                </dt>
+                <dd className="mt-1 font-medium text-foreground">{project.role}</dd>
+              </div>
+              {project.metrics?.[0] ? (
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                    Outcome
+                  </dt>
+                  <dd className="mt-1 font-medium text-blue-600 dark:text-blue-400">
+                    {project.metrics[0].value} {project.metrics[0].label}
+                  </dd>
+                </div>
+              ) : (
+                <div>
+                  <dt className="text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                    Scope
+                  </dt>
+                  <dd className="mt-1 font-medium text-foreground">{project.projectType}</dd>
+                </div>
+              )}
+            </dl>
           </div>
 
           {/* Visual Preview Column */}

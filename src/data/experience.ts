@@ -23,6 +23,18 @@ export interface SkillItem {
 
 export const experienceData: ExperienceItem[] = [
   {
+    id: "point-out",
+    role: "Product Designer",
+    period: "Dec 2026 - Present",
+    company: "Point-out",
+    employmentType: "Full-time",
+    location: "Milan, Lombardy, Italy (Remote)",
+    highlights: [
+      "First Product Designer at Point-out, working directly with the Chief Technology Officer (CTO) and founders on an artificial intelligence (AI) platform for Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA).",
+      "Leading end-to-end discovery, user research, user experience and user interface (UX/UI) design, and AI-assisted prototyping to shape analytics workflows and agentic AI experiences for marketing and communication teams."
+    ]
+  },
+  {
     id: "gococo",
     role: "Product Designer",
     period: "May 2026 - Oct 2026",

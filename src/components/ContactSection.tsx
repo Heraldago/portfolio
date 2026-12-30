@@ -29,11 +29,14 @@ export default function ContactSection() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10 py-16 sm:py-24">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="space-y-4 max-w-xl">
+            <p className="text-xs font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400">
+              Contact
+            </p>
             <h2 className="font-sans text-3xl sm:text-4xl font-bold tracking-tight text-foreground leading-tight">
               Let&apos;s start a conversation
             </h2>
             <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
-              Open for product design roles and selected freelance projects.
+              Available for selected freelance projects and product design collaborations.
             </p>
           </div>
 

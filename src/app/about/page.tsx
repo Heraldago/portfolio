@@ -13,14 +13,24 @@ export const metadata: Metadata = buildPageMetadata({
 
 const experience = [
   {
+    company: "Point-out",
+    role: "Product Designer",
+    period: "DEC 2026 - PRESENT",
+    location: "Milan, Lombardy, Italy (Remote)",
+    bullets: [
+      "First Product Designer at Point-out, working directly with the Chief Technology Officer (CTO) and founders on an artificial intelligence (AI) platform for Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA).",
+      "Leading end-to-end discovery, user research, user experience and user interface (UX/UI) design, and AI-assisted prototyping to shape analytics workflows and agentic AI experiences for marketing and communication teams.",
+    ],
+  },
+  {
     company: "GoCoCo",
     role: "Product Designer",
-    period: "APR 2026 - PRESENT",
+    period: "MAY 2026 - OCT 2026",
     location: "Barcelona, Spain",
     bullets: [
-      "Led mobile onboarding, collaborating with PMs and devs to migrate legacy flows to the new design system and design completely new flows.",
-      "Combined interviews, Clarity session replays, funnel analysis and competitor research to identify UX frictions and improve onboarding.",
-      "Ran weekly A/B tests: the new design system lifted conversion by 1.5%, while my new custom variant set the company's all-time record (+4.5%).",
+      "Led mobile onboarding (new-user setup), collaborating with product managers and developers to migrate legacy flows to the new design system and design new flows.",
+      "Combined interviews, Microsoft Clarity session replays, funnel analysis, and competitor research to identify friction points and improve onboarding.",
+      "Ran weekly A/B tests: the new design system lifted conversion by 1.5%, while my custom variant set the company's all-time record (+4.5%).",
     ],
   },
   {
@@ -112,34 +122,48 @@ export default function AboutPage() {
             <div className="md:col-span-8 space-y-5">
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
                 I&apos;m <strong className="font-bold text-foreground">Herald</strong>, 27, born and raised in{" "}
-                <MarkerHighlight delay={100}>Padua, Italy</MarkerHighlight>. I earned my{" "}
-                <strong className="font-bold text-foreground">Bachelor</strong>&apos;s degree in{" "}
-                <strong className="font-bold text-foreground">Communication</strong> at the University of Ferrara, then moved to{" "}
-                <MarkerHighlight delay={250}>Miami</MarkerHighlight> at 22. Throughout university and my years abroad, I always kept working as a{" "}
+                <MarkerHighlight delay={100}>Padua, Italy</MarkerHighlight>. I earned a{" "}
+                <strong className="font-bold text-foreground">Bachelor of Science (BSc)</strong> in{" "}
+                <strong className="font-bold text-foreground">Communication</strong> at the{" "}
+                <a
+                  href="https://www.unife.it/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-blue-600 dark:hover:text-blue-400"
+                >
+                  University of Ferrara
+                </a>
+                , then moved to <MarkerHighlight delay={250}>Miami</MarkerHighlight> at 22. Throughout university and my years abroad, I worked as a{" "}
                 <MarkerHighlight delay={400}>
                   pizza maker, delivery driver, waiter, dishwasher, and freelancer
                 </MarkerHighlight>
                 .
               </p>
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
-                At 24, I moved to Denmark to study{" "}
-                <strong className="font-bold text-foreground">MSc in IT</strong> -{" "}
+                At 24, I moved to Denmark for a{" "}
+                <strong className="font-bold text-foreground">Master of Science (MSc) in IT</strong> -{" "}
                 <MarkerHighlight delay={550}>Web Communication Design</MarkerHighlight> at the{" "}
-                <strong className="font-bold text-foreground">University of Southern Denmark</strong>
-                , turning a lifelong passion for technology into my career. I started as a{" "}
-                <strong className="font-bold text-foreground">UX/UI Designer</strong> at the{" "}
+                <a
+                  href="https://www.sdu.dk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-foreground underline underline-offset-4 hover:text-blue-600 dark:hover:text-blue-400"
+                >
+                  University of Southern Denmark
+                </a>
+                . I then spent two years as a{" "}
+                <strong className="font-bold text-foreground">user experience and user interface (UX/UI) Designer</strong> at the{" "}
                 <MarkerHighlight delay={700}>web agency</MarkerHighlight>{" "}
-                <strong className="font-bold text-foreground">naemt.nu</strong>, where I worked for two years.
+                <strong className="font-bold text-foreground">naemt.nu</strong> in Odense.
               </p>
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
-                After that, I joined{" "}
-                <strong className="font-bold text-foreground">GoCoCo</strong> as a{" "}
-                <strong className="font-bold text-foreground">Product Designer</strong>, a Barcelona-based{" "}
-                <MarkerHighlight delay={850}>startup</MarkerHighlight> building an AI mobile app that helps people with diabetes shop for groceries and manage their diet. There, I worked on implementing the new design system, onboarding, paywalls, and automating design-to-code-to-launch workflows with Claude Code. Now based in{" "}
-                <strong className="font-bold text-foreground">Padua, Italy</strong>,{" "}
-                <MarkerHighlight delay={1000}>
-                  I love designing and building products that help and simplify people&apos;s lives.
-                </MarkerHighlight>
+                After Denmark, I joined{" "}
+                <strong className="font-bold text-foreground">GoCoCo</strong> in Barcelona as a{" "}
+                <strong className="font-bold text-foreground">Product Designer</strong>, designing an artificial intelligence (AI) mobile app for people managing diabetes. I owned the new design system rollout, new-user onboarding, subscription screens (paywalls), and automated steps from design to launch using Claude Code (an AI coding assistant), reaching a +4.5% conversion record.
+              </p>
+              <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
+                Today I work remotely from <strong className="font-bold text-foreground">Padua, Italy</strong> as the first{" "}
+                <strong className="font-bold text-foreground">Product Designer at Point-out</strong>, partnering with the Chief Technology Officer (CTO) and founders to shape analytics workflows and agentic AI experiences for Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA).
               </p>
             </div>
           </div>

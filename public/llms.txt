@@ -1,15 +1,19 @@
 # Herald Ago - Product Designer
 
-> Portfolio of Herald Ago, a Product Designer based in Padua, Italy (MSc in IT - Web Communication Design, University of Southern Denmark). 3+ years of international experience across Denmark, Spain, and Italy, combining empirical user research, design systems, CRO/A/B testing, and WCAG 2.2 accessibility.
+> Portfolio of Herald Ago, a Product Designer based in Padua, Italy (Master of Science in IT - Web Communication Design, University of Southern Denmark). Currently the first Product Designer at Point-out, building an AI-powered Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA) platform. 3+ years of international experience across Denmark, Spain, and Italy combining user research, design systems, conversion rate optimization (CRO), A/B testing, and WCAG 2.2 accessibility.
 
 ## Profile
 
-- Role: Product Designer
+- Role: Product Designer at Point-out (Full-time, Remote)
 - Location: Padua, Italy
-- Education: MSc in IT - Web Communication Design (University of Southern Denmark), BSc in Communication (University of Ferrara)
+- Education: MSc in IT - Web Communication Design (University of Southern Denmark, https://www.sdu.dk/), BSc in Communication (University of Ferrara, https://www.unife.it/)
 - Languages: Italian (Native), English (C1), Spanish (B1), French (B1)
 - Contact: heraldago1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/heraldago/
+
+## Current Experience
+
+- **Point-out** (Dec 2026 - Present, Milan, Italy / Remote): First Product Designer working directly with the CTO and founders on an AI-powered GEO and GEA platform. Leading discovery, user research, UX/UI design, and AI-assisted prototyping for analytics workflows and agentic AI experiences.
 
 ## Primary Case Studies
 

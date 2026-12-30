@@ -19,10 +19,102 @@ export const metadata: Metadata = buildPageMetadata({
 export default function HomePage() {
   const featuredProjects = projectsData.slice(0, 3);
 
+  const faqItems = [
+    {
+      question: "What services does Herald Ago offer?",
+      answer:
+        "End-to-end digital product design, including user research, user experience and user interface (UX/UI) design, design systems, conversion rate optimization (CRO), A/B testing, and AI-assisted prototyping for web and mobile products.",
+    },
+    {
+      question: "Where does Herald currently work and is he available for freelance projects?",
+      answer:
+        "Herald is the first Product Designer at Point-out (full-time, remote from Padua, Italy), building an AI-powered Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA) platform. He takes on selected freelance product design projects.",
+    },
+    {
+      question: "What measurable results has Herald delivered?",
+      answer:
+        "At GoCoCo he lifted onboarding conversion by +1.5% on average and reached a +4.5% all-time record. At naemt.nu an e-commerce and information architecture redesign supported +31% gross profit and +187% net profit YoY. At Sydbank his redesign reduced task completion time by 66%.",
+    },
+    {
+      question: "What tools does Herald use from discovery to launch?",
+      answer:
+        "Figma for interface design and systems, Microsoft Clarity and Dovetail for user research, Superwall for mobile onboarding and A/B tests, and front-end technologies including React, HTML/CSS, and Claude Code for prototyping and launch workflows.",
+    },
+  ];
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       {/* Hero Section (White surface with rounded bottom border) */}
       <Hero />
+
+      {/* At-a-Glance Summary Block */}
+      <section className="w-full rounded-b-[2rem] sm:rounded-b-[3rem] border-b border-border/70 bg-background">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10 py-10 sm:py-12">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
+            <li className="rounded-2xl border border-border/70 bg-white dark:bg-surface p-5 space-y-1">
+              <span className="block text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                Current Role
+              </span>
+              <span className="block font-semibold text-foreground">
+                Product Designer at Point-out
+              </span>
+              <span className="block text-foreground/75 text-xs">
+                AI platform for GEO &amp; GEA (Remote)
+              </span>
+            </li>
+            <li className="rounded-2xl border border-border/70 bg-white dark:bg-surface p-5 space-y-1">
+              <span className="block text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                Focus Areas
+              </span>
+              <span className="block font-semibold text-foreground">
+                UX/UI, Design Systems &amp; CRO
+              </span>
+              <span className="block text-foreground/75 text-xs">
+                Mobile apps, SaaS &amp; analytics workflows
+              </span>
+            </li>
+            <li className="rounded-2xl border border-border/70 bg-white dark:bg-surface p-5 space-y-1">
+              <span className="block text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                Education &amp; Base
+              </span>
+              <span className="block font-semibold text-foreground">
+                MSc in IT - SDU Denmark
+              </span>
+              <span className="block text-foreground/75 text-xs">
+                Based in Padua, Italy (3+ yrs exp.)
+              </span>
+            </li>
+            <li className="rounded-2xl border border-border/70 bg-white dark:bg-surface p-5 space-y-1">
+              <span className="block text-[11px] font-semibold uppercase tracking-widest text-muted-fg">
+                Availability
+              </span>
+              <span className="block font-semibold text-foreground">
+                Selected Freelance Projects
+              </span>
+              <span className="block text-foreground/75 text-xs">
+                English (C1), Italian (Native)
+              </span>
+            </li>
+          </ul>
+        </div>
+      </section>
 
       {/* Selected Work (#f8fafc99 background with rounded bottom border) */}
       <section
@@ -82,34 +174,48 @@ export default function HomePage() {
             <div className="md:col-span-8 space-y-5">
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
                 I&apos;m <strong className="font-bold text-foreground">Herald</strong>, 27, born and raised in{" "}
-                <MarkerHighlight delay={100}>Padua, Italy</MarkerHighlight>. I earned my{" "}
-                <strong className="font-bold text-foreground">Bachelor</strong>&apos;s degree in{" "}
-                <strong className="font-bold text-foreground">Communication</strong> at the University of Ferrara, then moved to{" "}
-                <MarkerHighlight delay={250}>Miami</MarkerHighlight> at 22. Throughout university and my years abroad, I always kept working as a{" "}
+                <MarkerHighlight delay={100}>Padua, Italy</MarkerHighlight>. I earned a{" "}
+                <strong className="font-bold text-foreground">Bachelor of Science (BSc)</strong> in{" "}
+                <strong className="font-bold text-foreground">Communication</strong> at the{" "}
+                <a
+                  href="https://www.unife.it/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-blue-600 dark:hover:text-blue-400"
+                >
+                  University of Ferrara
+                </a>
+                , then moved to <MarkerHighlight delay={250}>Miami</MarkerHighlight> at 22. Throughout university and my years abroad, I worked as a{" "}
                 <MarkerHighlight delay={400}>
                   pizza maker, delivery driver, waiter, dishwasher, and freelancer
                 </MarkerHighlight>
                 .
               </p>
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
-                At 24, I moved to Denmark to study{" "}
-                <strong className="font-bold text-foreground">MSc in IT</strong> -{" "}
+                At 24, I moved to Denmark for a{" "}
+                <strong className="font-bold text-foreground">Master of Science (MSc) in IT</strong> -{" "}
                 <MarkerHighlight delay={550}>Web Communication Design</MarkerHighlight> at the{" "}
-                <strong className="font-bold text-foreground">University of Southern Denmark</strong>
-                , turning a lifelong passion for technology into my career. I started as a{" "}
-                <strong className="font-bold text-foreground">UX/UI Designer</strong> at the{" "}
+                <a
+                  href="https://www.sdu.dk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-foreground underline underline-offset-4 hover:text-blue-600 dark:hover:text-blue-400"
+                >
+                  University of Southern Denmark
+                </a>
+                . I then spent two years as a{" "}
+                <strong className="font-bold text-foreground">user experience and user interface (UX/UI) Designer</strong> at the{" "}
                 <MarkerHighlight delay={700}>web agency</MarkerHighlight>{" "}
-                <strong className="font-bold text-foreground">naemt.nu</strong>, where I worked for two years.
+                <strong className="font-bold text-foreground">naemt.nu</strong> in Odense.
               </p>
               <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
-                After that, I joined{" "}
-                <strong className="font-bold text-foreground">GoCoCo</strong> as a{" "}
-                <strong className="font-bold text-foreground">Product Designer</strong>, a Barcelona-based{" "}
-                <MarkerHighlight delay={850}>startup</MarkerHighlight> building an AI mobile app that helps people with diabetes shop for groceries and manage their diet. There, I worked on implementing the new design system, onboarding, paywalls, and automating design-to-code-to-launch workflows with Claude Code. Now based in{" "}
-                <strong className="font-bold text-foreground">Padua, Italy</strong>,{" "}
-                <MarkerHighlight delay={1000}>
-                  I love designing and building products that help and simplify people&apos;s lives.
-                </MarkerHighlight>
+                After Denmark, I joined{" "}
+                <strong className="font-bold text-foreground">GoCoCo</strong> in Barcelona as a{" "}
+                <strong className="font-bold text-foreground">Product Designer</strong>, designing an artificial intelligence (AI) mobile app for people managing diabetes. I owned the new design system rollout, new-user onboarding, subscription screens (paywalls), and automated steps from design to launch with Claude Code (an AI coding assistant), reaching a +4.5% conversion record.
+              </p>
+              <p className="text-base sm:text-lg text-foreground/85 leading-relaxed">
+                Today I work remotely from <strong className="font-bold text-foreground">Padua, Italy</strong> as the first{" "}
+                <strong className="font-bold text-foreground">Product Designer at Point-out</strong>, partnering with the Chief Technology Officer (CTO) and founders to build analytics workflows and agentic AI experiences for Generative Engine Optimization (GEO) and Generative Engine Advertising (GEA).
               </p>
 
               <div className="pt-3">
@@ -127,6 +233,34 @@ export default function HomePage() {
 
       {/* Endorsements (#f8fafc99 background with rounded bottom border) */}
       <Testimonials />
+
+      {/* FAQ Section */}
+      <section
+        id="faq"
+        className="scroll-mt-20 w-full rounded-b-[2rem] sm:rounded-b-[3rem] border-b border-border/70 py-14 sm:py-20"
+      >
+        <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10 space-y-8">
+          <h2 className="font-sans text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
+            Frequently Asked Questions
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {faqItems.map((item) => (
+              <details
+                key={item.question}
+                open
+                className="rounded-3xl border border-border/70 bg-white dark:bg-surface p-6 space-y-2"
+              >
+                <summary className="cursor-pointer font-sans text-base sm:text-lg font-bold text-foreground list-none">
+                  {item.question}
+                </summary>
+                <p className="text-sm sm:text-base text-foreground/85 leading-relaxed pt-1">
+                  {item.answer}
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Contact Section (White surface with rounded bottom border) */}
       <ContactSection />
